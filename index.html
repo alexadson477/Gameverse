@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GameVerse - Universo Gamer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bgCanvas"></canvas> <!-- Fundo neon -->
+
+<div class="sidebar">
+  <h1>🎮 GameVerse</h1>
+  <input type="text" id="search" placeholder="Pesquisar...">
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#lancamentos">Lançamentos</a>
+    <a href="#curiosidades">Curiosidades</a>
+    <a href="#dicas">Dicas</a>
+  </nav>
+</div>
+
+<div class="main">
+  <section id="inicio" class="hero">
+    <h1>Bem-vindo ao GameVerse</h1>
+    <p>O universo completo dos games: curiosidades, dicas, lançamentos e tudo para gamers de verdade.</p>
+  </section>
+
+  <section id="lancamentos" class="section">
+    <h2>Lançamentos Recentes</h2>
+    <div class="grid" id="gridLancamentos"></div>
+  </section>
+
+  <section id="curiosidades" class="section">
+    <h2>Curiosidades Gamer</h2>
+    <div class="grid" id="gridCuriosidades"></div>
+  </section>
+
+  <section id="dicas" class="section">
+    <h2>Dicas e Truques</h2>
+    <div class="grid" id="gridDicas"></div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> GameVerse
+  </footer>
+</div>
+
+<!-- Modal Ler Mais -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <button class="close-modal" id="closeModal">&times;</button>
+    <h3 id="modalTitle"></h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
